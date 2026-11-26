@@ -7,7 +7,7 @@ import urllib.parse
 import urllib.request
 
 
-
+# If your running this demo for the first time you must install flask. ---->  py -m pip install flask (Once only)
 # Run by using in terminal : py demo.py 
 # Feel free to test your own email and password by ----> py demo.py xxxxx@gmail.com  password
 email = sys.argv[1] if len(sys.argv) > 1 else "itis3200@gmail.com"
