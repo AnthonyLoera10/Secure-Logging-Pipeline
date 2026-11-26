@@ -31,6 +31,8 @@ useful information for monitoring and debugging.
 
 ## Security Mechanisms
 
+Primary mechanism: central redaction filter (complete mediation). Supporting mechanism: HMAC-SHA256 pseudonymization of emails.
+
 | Sensitive Data | Protection Method |
 | Email addresses | HMAC-SHA256 with a secret key |
 | IPv4 addresses | Last octet replaced with `x` |
@@ -65,6 +67,12 @@ IPv4 masking, and secret exclusion.
 The demonstration automatically starts the application in broken
 and secure modes, submits a login request, and displays the
 resulting log files.
+
+**Setup (one time):** install Flask first.
+
+- Windows: `py -m pip install flask`
+- macOS / Linux: `python3 -m pip install flask`
+
 
 ### macOS / Linux
 
