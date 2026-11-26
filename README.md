@@ -34,6 +34,7 @@ useful information for monitoring and debugging.
 Primary mechanism: central redaction filter (complete mediation). Supporting mechanism: HMAC-SHA256 pseudonymization of emails.
 
 | Sensitive Data | Protection Method |
+| --- | --- |
 | Email addresses | HMAC-SHA256 with a secret key |
 | IPv4 addresses | Last octet replaced with `x` |
 | Passwords | Completely excluded |
